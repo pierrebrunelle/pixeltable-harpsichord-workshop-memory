@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or adapt this example app, please cite it using these metadata."
+type: software
+title: "harpsichord restoration workshop RAG agent built with Pixeltable"
+abstract: "A harpsichord workshop assistant with long-term memory: repair notes split into sentences and embedded, a memories table the agent writes back to through a remember tool, and a gpt-4o-mini agent that recalls both."
+authors:
+  - given-names: "Pierre"
+    family-names: "Brunelle"
+repository-code: "https://github.com/pierrebrunelle/pixeltable-harpsichord-workshop-memory"
+url: "https://pierrebrunelle.github.io/awesome-pixeltable-apps/"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-12
+keywords:
+  - "pixeltable"
+  - "pixeltable-example"
+  - "python"
+  - "rag"
+  - "harpsichord"
+  - "instrument-restoration"
+  - "rag-agent"
+  - "configuration"
+  - "multimodal"
+  - "ai"

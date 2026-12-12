@@ -1,0 +1,20 @@
+[project]
+name = "pixeltable-harpsichord-workshop-memory"
+version = "0.1.0"
+description = "A harpsichord workshop assistant with long-term memory: repair notes split into sentences and embedded, a memories table the agent writes back to through a remember tool, and a gpt-4o-mini agent that recalls both - built with Pixeltable"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{ name = "Pierre Brunelle" }]
+keywords = ["pixeltable", "multimodal", "ai", "computed-columns", "data-infrastructure", "harpsichord-workshop-memory"]
+dependencies = [
+    "pixeltable>=0.7.27",
+    "openai",
+    "spacy>=3.8",
+    "en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl",
+]
+
+[project.urls]
+Homepage = "https://pixeltable.com"
+Documentation = "https://docs.pixeltable.com"
+Pixeltable = "https://github.com/pixeltable/pixeltable"
